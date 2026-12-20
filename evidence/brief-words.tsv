@@ -1,0 +1,8 @@
+3D	mundo em three.js: estrada, ilha, mar, túnel e carros modelados em 3D (world3d.js, models3d.js)	evidence/play.png
+modelo 3d	quatro carros modelados por seções com rodas detalhadas e LOD; props instanciados (models3d.js)	evidence/figures.png
+bossa turbo	Bossa Turbo é a música do título, do sol, da noite e do dinâmico (index.html songFor)	not assessed: som não aparece em screenshot
+efeitos	fumaça, chama de nitro, poeira, respingos, faíscas, gotas na tela, raios, faróis e luzes noturnas em 3D	evidence/play.png
+mais de um modelo de carro	Brisa, Coral GT, Maré 68, Tubarão R	evidence/figures.png
+praias	orla, coqueiral, vila, dunas e falésias em volta da ilha	evidence/play.png
+climas como chuvas	sol, pôr do sol, nublado, chuva, noite, tempestade e dinâmico	evidence/rain.png
+musica legal	quatro músicas do Web Audio (a nova: Samba do Farol), T troca	not assessed: som não aparece em screenshot

@@ -1,0 +1,150 @@
+# The one-shot's small check (check-run/1).
+# Written by one-shot-check.sh --record: the results are /prototype's reading of
+# evidence/self-check.tsv; never edited by hand.
+kind: check-run/1
+engine: web
+browser: "HeadlessChrome/157.0.0.0"
+time: "2026-11-15 16:17:54"
+checks:
+  - id: boots
+    result: pass
+    evidence:
+      - "evidence/self-check.tsv"
+  - id: shot
+    result: pass
+    evidence:
+      - "evidence/play.png"
+  - id: outlines
+    result: pass
+    evidence:
+      - "evidence/figures.png"
+  - id: brief-words
+    result: pass
+    evidence:
+      - "evidence/brief-words.tsv"
+  - id: emoji
+    result: pass
+    evidence:
+      - "evidence/self-check.tsv"
+  - id: nearest-game
+    result: pass
+    evidence:
+      - "evidence/nearest-game.txt"
+brief_checklist:
+  - id: L1
+    result: pass
+    evidence: "evidence/race-sun.png"
+    item: "Look: arcade ensolarado e saturado, em 3D (three.js) numa ilha cercada de mar; mar turquesa com espuma quebrando na areia ao lado da pista, areia dourada, zebras coral e brancas, coqueiros curvados, calçadão listrado. Paleta: céu azul (fundo), turquesa (mar e destaques do HUD), coral (zebras, perigo), amarelo-sol (texto de destaque), navy translúcido (painéis). Detalhe de assinatura: a espuma das ondas pulsando na beira da pista e o farol girando à noite. Every figure drawn, no emoji, no plain circles. *(provisional)*"
+  - id: L2
+    result: pass
+    evidence: "evidence/play.png"
+    item: "References: corridas arcade de estrada em 3D (sensação de velocidade e cenário passando nas laterais). *(guessed)*"
+  - id: L3
+    result: pass
+    evidence: "index.html:517"
+    item: "View: 3D (three.js) · Camera: chase atrás do carro, câmera alta e câmera de capô (C troca)."
+  - id: L4
+    result: pass
+    evidence: "evidence/figures.png"
+    item: "Cars: modelados em código por seções (loft em quads), caixas de roda recortadas, pintura com verniz, vidros, cromados, rodas com pneu, aro, disco e pinça; LOD para rivais distantes; exportáveis em .glb na garagem. Texturas feitas em código: pintura com flocos metálicos, frisos de porta e decalques, pneus com banda e letras, fibra de carbono, couro; asfalto com relevo, areia com marolas, grama, rocha com estratos, tábuas, fachadas com sacadas."
+  - id: L5
+    result: not_run
+    mark: not assessed
+    why: "quatro músicas no código (Samba do Farol é a nova); som não aparece em screenshot"
+    evidence: "audio.js:178"
+    item: "Music: quatro músicas (Brisa de Verão, Bossa Turbo, Tempestade Neon, Samba do Farol)."
+  - id: F1
+    result: pass
+    evidence: "evidence/race-sun.png"
+    item: "Corrida de 3 voltas contra 7 rivais, com posição, volta e tempos na tela e tela final com classificação"
+  - id: F2
+    result: pass
+    evidence: "evidence/figures.png"
+    item: "4 modelos de carro com silhuetas e atributos diferentes (buggy, esportivo, conversível clássico, hatch de rali) e 7 cores"
+  - id: F3
+    result: pass
+    evidence: "evidence/tunnel-sunset.png"
+    item: "3 pistas de praia: orla com calçadão, falésias com túnel e farol, vila de pescadores e dunas"
+  - id: F4
+    result: pass
+    evidence: "evidence/rain.png"
+    item: "Climas: sol, pôr do sol, nublado, chuva, noite, tempestade e dinâmico (muda durante a prova)"
+  - id: F5
+    result: not_run
+    mark: not assessed
+    why: "quatro músicas (nova: Samba do Farol), motor, pneus, chuva, ondas e trovões estão no código; som não aparece em screenshot"
+    evidence: "audio.js:178"
+    item: "Música própria tocada pelo Web Audio, 4 faixas trocáveis, mais motor, pneus, chuva, ondas e trovões"
+  - id: F6
+    result: pass
+    evidence: "evidence/rain.png"
+    item: "Efeitos: drift com fumaça, nitro com chama, poeira de areia, respingos, gotas na tela, raios, faróis e luzes noturnas"
+  - id: F7
+    result: pass
+    evidence: "index.html:254"
+    item: "Drift que enche o nitro; largada perfeita; voltar à pista com R"
+  - id: F8
+    result: pass
+    evidence: "index.html:372"
+    item: "Rivais com linhas limpas e leve ajuda para quem está atrás"
+  - id: S1
+    result: pass
+    evidence: "evidence/figures.png"
+    item: "mais de um modelo de carro · in the slice"
+  - id: S2
+    result: pass
+    evidence: "evidence/rain.png"
+    item: "climas como chuvas · in the slice"
+  - id: S3
+    result: not_run
+    mark: not assessed
+    why: "som não verificável por imagem"
+    evidence: "audio.js:178"
+    item: "musica · in the slice"
+  - id: S4
+    result: pass
+    evidence: "evidence/night.png"
+    item: "efeitos · in the slice"
+  - id: M1
+    result: pass
+    evidence: "evidence/garage.png"
+    item: "Tela de título com a orla passando ao fundo; Enter abre a garagem, onde o jogador escolhe carro, cor, pista, clima, voltas e dificuldade com as setas."
+  - id: M2
+    result: pass
+    evidence: "index.html:415"
+    item: "Enter larga: semáforo 3-2-1, quem acelera no último instante ganha \"largada perfeita\"."
+  - id: M3
+    result: not_run
+    mark: not assessed
+    why: "se a primeira reta e a curva ensinam o drift é sensação de jogo: só jogando"
+    evidence: "index.html:254"
+    item: "A primeira reta ensina acelerar e desviar dos rivais; a primeira curva média mostra que dá para frear ou segurar Espaço para derrapar, e o drift enche a barra de nitro."
+  - id: M4
+    result: not_run
+    mark: not assessed
+    why: "se o nitro e as ultrapassagens pagam na primeira volta é sensação de jogo: só jogando"
+    evidence: "index.html:254"
+    item: "Antes do fim da primeira volta o jogador gasta o nitro numa reta e passa dois carros: o gancho paga *(provisional)*."
+  - id: C1
+    result: pass
+    evidence: "index.html:146"
+    item: "Os rivais saem na frente (o jogador larga em último) e ficam próximos, com leve ajuda para quem está atrás."
+  - id: C2
+    result: fail
+    why: broken
+    evidence: "index.html:312"
+    item: "A primeira curva fechada chega por volta dos 30 s; sair na areia custa velocidade (menos para o buggy), bater num coqueiro quase para o carro."
+  - id: C3
+    result: pass
+    evidence: "evidence/rain.png"
+    item: "Chuva e tempestade reduzem a aderência e a visibilidade; o clima dinâmico vira no meio da corrida."
+  - id: C4
+    result: pass
+    evidence: "index.html:209"
+    item: "Perder é terminar fora do pódio; recomeçar é um toque *(provisional)*."
+measures:
+  - id: step-time
+    value: 2.200
+    unit: ms
+    by: browser
+    detail: "mean 0.041 ms, slowest 2.200 ms, 660 steps"

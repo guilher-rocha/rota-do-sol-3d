@@ -1,0 +1,25 @@
+L1	pass	evidence/race-sun.png	mar turquesa com espuma na areia, zebras coral e brancas, coqueiros curvados, calçadão de ondas, painéis navy; farol girando à noite em evidence/night.png
+L2	pass	evidence/play.png	estrada em 3D com o cenário passando dos lados e linhas de velocidade em alta
+L3	pass	index.html:517	3D em three.js; C alterna câmera de perseguição, alta e de capô (updateCamera3D)
+L4	pass	evidence/figures.png	texturas em código: pintura com flocos, frisos, decalques e letras (garage.png), asfalto com relevo e pista molhada (rain.png), areia, grama, rocha e tábuas (night.png); carrocerias por seções em quads com caixas de roda recortadas (models3d.js:371), rodas com pneu, aro, disco e pinça (models3d.js:428), LOD para rivais (models3d.js:708), exportação .glb testada (evidence/garage-export.png)
+F1	pass	evidence/race-sun.png	3 voltas contra 7 rivais com posição, volta e tempos no HUD; tela final reaproveitada da versão 2D (hud.js drawResultsScreen)
+F2	pass	evidence/figures.png	Brisa, Coral GT, Maré 68 e Tubarão R com silhuetas e atributos próprios; 7 cores
+F3	pass	evidence/tunnel-sunset.png	orla com calçadão (race-sun.png), falésias com guard-rail e túnel na rocha (tunnel-sunset.png), vila e dunas em track3d.js
+F4	pass	evidence/rain.png	chuva (rain.png), noite (night.png), pôr do sol (tunnel-sunset.png), sol (race-sun.png); nublado, tempestade e dinâmico em world3d.js WEATHERS
+F5	not_assessed	audio.js:178	quatro músicas (nova: Samba do Farol), motor, pneus, chuva, ondas e trovões estão no código; som não aparece em screenshot
+F6	pass	evidence/rain.png	gotas na tela, chuva, pista molhada e respingos (rain.png), poeira de areia (play.png), faróis e luzes noturnas (night.png); fumaça, chama de nitro e faíscas em index.html emitParticles
+F7	pass	index.html:254	drift enche o nitro, largada perfeita e R para voltar à pista (mesma lógica da versão 2D, updatePlayer)
+F8	pass	index.html:372	rivais desviam e aliviam à frente / apertam atrás (updateAI, catchup)
+S1	pass	evidence/figures.png	quatro modelos de carro
+S2	pass	evidence/rain.png	climas com chuva, reduz aderência e cria poças refletindo
+S3	not_assessed	audio.js:178	som não verificável por imagem
+S4	pass	evidence/night.png	efeitos de luz, chuva, poeira e partículas em 3D visíveis nas fotos
+M1	pass	evidence/garage.png	título com a corrida demonstrativa em 3D ao fundo; garagem com carro girando na plataforma e as escolhas de carro, cor, pista, clima, voltas e dificuldade
+M2	pass	index.html:415	semáforo 3-2-1 (hud.js drawCountdown) e largada perfeita
+M3	not_assessed	index.html:254	se a primeira reta e a curva ensinam o drift é sensação de jogo: só jogando
+M4	not_assessed	index.html:254	se o nitro e as ultrapassagens pagam na primeira volta é sensação de jogo: só jogando
+C1	pass	index.html:146	jogador larga em último no grid; rivais próximos com ajuda leve
+C2	broken	index.html:312	areia freia menos o buggy e bater em coqueiro quase para o carro, mas a primeira curva fechada da Orla Dourada chega por volta de 22 s, antes dos ~30 s do brief
+C3	pass	evidence/rain.png	chuva reduz aderência e visibilidade (neblina e gotas); o dinâmico vira durante a prova
+C4	pass	index.html:209	fora do pódio mostra FIM DE PROVA; Correr de novo ou R recomeça
+L5	not_assessed	audio.js:178	quatro músicas no código (Samba do Farol é a nova); som não aparece em screenshot

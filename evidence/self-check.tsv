@@ -1,0 +1,80 @@
+time	2026-12-03 23:43:48
+keep	lines	0	pinned	0
+briefword	3d	shown	evidence/play.png
+checklist	L1	pass	evidence/race-sun.png	Look: arcade ensolarado e saturado, em 3D (three.js) numa ilha cercada de mar; mar turquesa com espuma quebrando na areia ao lado da pista, areia dourada, zebras coral e brancas, coqueiros curvados, calçadão listrado. Paleta: céu azul (fundo), turquesa (mar e destaques do HUD), coral (zebras, perigo), amarelo-sol (texto de destaque), navy translúcido (painéis). Detalhe de assinatura: a espuma das ondas pulsando na beira da pista e o farol girando à noite. Every figure drawn, no emoji, no plain circles. *(provisional)*	mar turquesa com espuma na areia, zebras coral e brancas, coqueiros curvados, calçadão de ondas, painéis navy; farol girando à noite em evidence/night.png
+checklist	L2	pass	evidence/play.png	References: corridas arcade de estrada em 3D (sensação de velocidade e cenário passando nas laterais). *(guessed)*	estrada em 3D com o cenário passando dos lados e linhas de velocidade em alta
+checklist	L3	pass	index.html:517	View: 3D (three.js) · Camera: chase atrás do carro, câmera alta e câmera de capô (C troca).	3D em three.js; C alterna câmera de perseguição, alta e de capô (updateCamera3D)
+checklist	L4	pass	evidence/figures.png	Cars: modelados em código por seções (loft em quads), caixas de roda recortadas, pintura com verniz, vidros, cromados, rodas com pneu, aro, disco e pinça; LOD para rivais distantes; exportáveis em .glb na garagem. Texturas feitas em código: pintura com flocos metálicos, frisos de porta e decalques, pneus com banda e letras, fibra de carbono, couro; asfalto com relevo, areia com marolas, grama, rocha com estratos, tábuas, fachadas com sacadas.	texturas em código: pintura com flocos, frisos, decalques e letras (garage.png), asfalto com relevo e pista molhada (rain.png), areia, grama, rocha e tábuas (night.png); carrocerias por seções em quads com caixas de roda recortadas (models3d.js:371), rodas com pneu, aro, disco e pinça (models3d.js:428), LOD para rivais (models3d.js:708), exportação .glb testada (evidence/garage-export.png)
+checklist	L5	not_assessed	audio.js:178	Music: quatro músicas (Brisa de Verão, Bossa Turbo, Tempestade Neon, Samba do Farol).	quatro músicas no código (Samba do Farol é a nova); som não aparece em screenshot
+checklist	F1	pass	evidence/race-sun.png	Corrida de 3 voltas contra 7 rivais, com posição, volta e tempos na tela e tela final com classificação	3 voltas contra 7 rivais com posição, volta e tempos no HUD; tela final reaproveitada da versão 2D (hud.js drawResultsScreen)
+checklist	F2	pass	evidence/figures.png	4 modelos de carro com silhuetas e atributos diferentes (buggy, esportivo, conversível clássico, hatch de rali) e 7 cores	Brisa, Coral GT, Maré 68 e Tubarão R com silhuetas e atributos próprios; 7 cores
+checklist	F3	pass	evidence/tunnel-sunset.png	3 pistas de praia: orla com calçadão, falésias com túnel e farol, vila de pescadores e dunas	orla com calçadão (race-sun.png), falésias com guard-rail e túnel na rocha (tunnel-sunset.png), vila e dunas em track3d.js
+checklist	F4	pass	evidence/rain.png	Climas: sol, pôr do sol, nublado, chuva, noite, tempestade e dinâmico (muda durante a prova)	chuva (rain.png), noite (night.png), pôr do sol (tunnel-sunset.png), sol (race-sun.png); nublado, tempestade e dinâmico em world3d.js WEATHERS
+checklist	F5	not_assessed	audio.js:178	Música própria tocada pelo Web Audio, 4 faixas trocáveis, mais motor, pneus, chuva, ondas e trovões	quatro músicas (nova: Samba do Farol), motor, pneus, chuva, ondas e trovões estão no código; som não aparece em screenshot
+checklist	F6	pass	evidence/rain.png	Efeitos: drift com fumaça, nitro com chama, poeira de areia, respingos, gotas na tela, raios, faróis e luzes noturnas	gotas na tela, chuva, pista molhada e respingos (rain.png), poeira de areia (play.png), faróis e luzes noturnas (night.png); fumaça, chama de nitro e faíscas em index.html emitParticles
+checklist	F7	pass	index.html:254	Drift que enche o nitro; largada perfeita; voltar à pista com R	drift enche o nitro, largada perfeita e R para voltar à pista (mesma lógica da versão 2D, updatePlayer)
+checklist	F8	pass	index.html:372	Caixas de itens: nitro, escudo e óleo; escudo temporário e manchas de óleo com derrapagem	rivais desviam e aliviam à frente / apertam atrás (updateAI, catchup)
+checklist	F9	unlisted	-	Rampas nas pistas, saltos com gravidade, pouso e desvio pela IA	
+checklist	F10	unlisted	-	Rivais com linhas limpas e leve ajuda para quem está atrás	
+checklist	S1	pass	evidence/figures.png	mais de um modelo de carro · in the slice	quatro modelos de carro
+checklist	S2	pass	evidence/rain.png	climas como chuvas · in the slice	climas com chuva, reduz aderência e cria poças refletindo
+checklist	S3	not_assessed	audio.js:178	musica · in the slice	som não verificável por imagem
+checklist	S4	pass	evidence/night.png	efeitos · in the slice	efeitos de luz, chuva, poeira e partículas em 3D visíveis nas fotos
+checklist	M1	pass	evidence/garage.png	Tela de título com a orla passando ao fundo; Enter abre a garagem, onde o jogador escolhe carro, cor, pista, clima, voltas e dificuldade com as setas.	título com a corrida demonstrativa em 3D ao fundo; garagem com carro girando na plataforma e as escolhas de carro, cor, pista, clima, voltas e dificuldade
+checklist	M2	pass	index.html:415	Enter larga: semáforo 3-2-1, quem acelera no último instante ganha "largada perfeita".	semáforo 3-2-1 (hud.js drawCountdown) e largada perfeita
+checklist	M3	not_assessed	index.html:254	A primeira reta ensina acelerar e desviar dos rivais; a primeira curva média mostra que dá para frear ou segurar Espaço para derrapar, e o drift enche a barra de nitro.	se a primeira reta e a curva ensinam o drift é sensação de jogo: só jogando
+checklist	M4	not_assessed	index.html:254	Antes do fim da primeira volta o jogador gasta o nitro numa reta e passa dois carros: o gancho paga *(provisional)*.	se o nitro e as ultrapassagens pagam na primeira volta é sensação de jogo: só jogando
+checklist	C1	pass	index.html:146	Os rivais saem na frente (o jogador larga em último) e ficam próximos, com leve ajuda para quem está atrás.	jogador larga em último no grid; rivais próximos com ajuda leve
+checklist	C2	broken	index.html:312	A primeira curva fechada chega por volta dos 30 s; sair na areia custa velocidade (menos para o buggy), bater num coqueiro quase para o carro.	areia freia menos o buggy e bater em coqueiro quase para o carro, mas a primeira curva fechada da Orla Dourada chega por volta de 22 s, antes dos ~30 s do brief
+checklist	C3	pass	evidence/rain.png	Chuva e tempestade reduzem a aderência e a visibilidade; o clima dinâmico vira no meio da corrida.	chuva reduz aderência e visibilidade (neblina e gotas); o dinâmico vira durante a prova
+checklist	C4	pass	index.html:209	Perder é terminar fora do pódio; recomeçar é um toque *(provisional)*.	fora do pódio mostra FIM DE PROVA; Correr de novo ou R recomeça
+webgl	ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)
+browser	HeadlessChrome/158.0.0.0
+console	play	2165	[.WebGL-0x61c02807c00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+scene	play	0	title
+scene	play	1	menu
+scene	play	5	play
+digits	log	bold 46px Arial	tabular	0
+digits	log	bold 52px "Trebuchet MS"	tabular	0
+digits	log	bold 26px "Trebuchet MS"	tabular	0
+digits	log	bold 60px "Trebuchet MS", "Segoe UI", Arial, sans-serif	tabular	0
+digits	log	bold 22px "Trebuchet MS", "Segoe UI", Arial, sans-serif	tabular	0
+digits	log	bold 34px "Trebuchet MS", "Segoe UI", Arial, sans-serif	tabular	0
+digits	log	16px "Trebuchet MS", "Segoe UI", Arial, sans-serif	tabular	0
+digits	log	bold 16px "Trebuchet MS", "Segoe UI", Arial, sans-serif	tabular	0
+digits	log	bold 30px "Trebuchet MS", "Segoe UI", Arial, sans-serif	tabular	0
+digits	log	bold 32px "Trebuchet MS", "Segoe UI", Arial, sans-serif	tabular	0
+digits	log	bold 93.3333px "Trebuchet MS", "Segoe UI", Arial, sans-serif	tabular	0
+measure	step-time	play	0.105	4.100	660
+lane	play	stop	11.0	10403
+console	play	0	[.WebGL-0x61c02807c00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+console	play	0	[.WebGL-0x61c02807c00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)
+uncaught	play	0
+text	play	canvas	34,28,95,45	21.0	14.00	inside	POSIÇÃO
+text	play	canvas	37,60,92,103	82.5	18.46	inside	8º
+text	play	canvas	98,88,119,104	31.5	14.00	inside	/8
+text	play	canvas	209,31,255,42	21.0	14.08	inside	VOLTA
+text	play	canvas	205,72,252,96	46.5	18.38	inside	1/3
+text	play	canvas	53,151,103,162	21.0	18.47	inside	1. Caio
+text	play	canvas	52,175,104,187	21.0	18.47	inside	2. Rafa
+text	play	canvas	52,201,99,212	21.0	18.47	inside	3. Iara
+text	play	canvas	51,226,97,237	21.0	18.47	inside	4. Lua
+text	play	canvas	52,251,104,262	21.0	18.47	inside	5. Nina
+text	play	canvas	52,276,113,287	21.0	18.47	inside	6. Bento
+text	play	canvas	52,299,98,312	21.0	18.47	inside	7. Téo
+text	play	canvas	52,325,107,337	21.0	12.79	inside	8. Você
+text	play	canvas	489,35,539,46	21.0	14.02	inside	TEMPO
+text	play	canvas	684,31,793,52	40.5	18.38	inside	0:07.90
+text	play	canvas	489,70,600,81	21.0	13.94	inside	VOLTA 0:05.93
+text	play	canvas	679,70,794,81	21.0	9.80	inside	MELHOR --:--.--
+text	play	canvas	1118,242,1141,255	22.5	18.38	inside	Sol
+text	play	canvas	1138,626,1172,649	45.0	18.56	inside	18
+text	play	canvas	1137,659,1170,670	19.5	13.98	inside	km/h
+text	play	canvas	1202,586,1210,602	31.5	12.77	inside	1
+text	play	canvas	32,675,78,686	21.0	14.10	inside	NITRO
+text	play	canvas	344,664,369,672	15.0	14.09	inside	ITEM
+text	play	canvas	387,681,427,692	21.0	13.93	inside	VAZIO
+text	play	canvas	533,681,542,692	21.0	12.73	inside	E
+screen	play	drawn
+shot	play	prototypes/rota-do-sol-3d/evidence/play.png
+responds	changed	200
